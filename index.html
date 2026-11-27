@@ -55,7 +55,18 @@
 
   main { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem 4rem; }
 
-  header.hero { padding: 4.5rem 0 3rem; border-bottom: 1px solid var(--rule); }
+  header.hero {
+    padding: 4.5rem 0 3rem; border-bottom: 1px solid var(--rule);
+    display: grid; grid-template-columns: 1fr 220px; gap: 2.5rem; align-items: start;
+  }
+  .headshot {
+    width: 220px; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px;
+    border: 1px solid var(--rule); box-shadow: 0 8px 24px rgb(0 0 0 / .08);
+  }
+  @media (max-width: 720px) {
+    header.hero { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2.5rem; }
+    .headshot { width: 140px; order: -1; }
+  }
   .hero h1 {
     font-family: Georgia, "Times New Roman", serif;
     font-weight: 400; font-size: clamp(2.4rem, 6vw, 3.6rem);
@@ -155,6 +166,7 @@
 
 <main id="top">
   <header class="hero">
+    <div>
     <h1>Preston J. Dihle</h1>
     <p class="role">Military Intelligence Officer · Microbiologist · Biodefense &amp; AI-Enabled Analysis</p>
     <p class="clearance">TS/SCI Clearance</p>
@@ -169,6 +181,8 @@
       <a class="btn" href="https://www.linkedin.com/in/dihle/">LinkedIn</a>
       <a class="btn" href="https://github.com/PrestonDihle">GitHub</a>
     </div>
+    </div>
+    <img class="headshot" src="images/headshot.webp" width="864" height="1152" alt="Headshot of Preston J. Dihle">
   </header>
 
   <section id="projects">
@@ -177,8 +191,8 @@
       <article class="card featured">
         <h3>Simple SITTEMP</h3>
         <a class="shot" href="https://sittemp.com/">
-          <img src="images/simple-sittemp.jpg" width="1440" height="900" loading="lazy"
-               alt="Simple SITTEMP showing a terrain map of Fort Irwin with an MGRS grid overlay, drawing toolbar and coordinate panel">
+          <img src="images/simple-sittemp.webp" width="1936" height="1089" loading="lazy"
+               alt="Simple SITTEMP situational template on a terrain map with an MGRS grid: kill zones, an enemy air defense threat fan, an attack axis, a unit symbol and an air route with checkpoints">
         </a>
         <p>
           A lightweight, browser-based mapping tool for building Situational Templates. Planners place NATO-standard
