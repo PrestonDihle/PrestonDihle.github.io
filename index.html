@@ -22,7 +22,7 @@ nav .name { margin-right: auto; font-family: Fraunces, serif; text-transform: no
 
 main { max-width: var(--max); margin: 0 auto; padding: 0 2rem 4rem; }
 header.hero { display: grid; grid-template-columns: 1fr 300px; gap: 3rem; padding: 4rem 0 3.5rem; border-bottom: 2px solid var(--rule); align-items: end; }
-.hero h1 { font-family: Fraunces, serif; font-weight: 800; font-size: clamp(3.5rem, 10vw, 8rem); line-height: .9; letter-spacing: -.045em; margin: 0 0 1.5rem; }
+.hero h1 { font-family: Fraunces, serif; font-weight: 400; font-variation-settings: "opsz" 24; font-size: clamp(3.5rem, 10vw, 7rem); line-height: .95; letter-spacing: -.03em; margin: 0 0 1.5rem; }
 .hero .role { font-size: 1.05rem; font-weight: 600; margin: 0 0 1rem; color: var(--accent); }
 .clearance { display: inline-block; margin: 0 0 1.5rem; padding: .3rem .8rem; background: var(--ink); color: var(--bg); font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .hero p.summary { font-family: Fraunces, serif; font-size: 1.35rem; line-height: 1.45; max-width: 34em; margin: 0 0 2rem; }
@@ -95,10 +95,10 @@ footer { max-width: var(--max); margin: 0 auto; padding: 2rem; font-size: .85rem
 <nav>
   <div class="inner">
     <a class="name" href="#top">Preston Dihle</a>
-    <a href="#projects">Project</a>
     <a href="#experience">Experience</a>
     <a href="#publications">Publications</a>
     <a href="#education">Education</a>
+    <a href="#projects">Project</a>
   </div>
 </nav>
 
@@ -118,35 +118,12 @@ footer { max-width: var(--max); margin: 0 auto; padding: 2rem; font-size: .85rem
       <a class="btn primary" href="mailto:preston@dihle.org">preston@dihle.org</a>
       <a class="btn" href="https://www.linkedin.com/in/dihle/">LinkedIn</a>
       <a class="btn" href="https://github.com/PrestonDihle">GitHub</a>
+      <a class="btn" href="https://sittemp.com/">sittemp.com</a>
     </div>
     </div>
     <img class="headshot" src="images/headshot.webp" width="864" height="1152" alt="Headshot of Preston J. Dihle">
   </header>
 
-  <section id="projects">
-    <h2>Project</h2>
-    <div class="projects">
-      <article class="card featured">
-        <h3>Simple SITTEMP</h3>
-        <a class="shot" href="https://sittemp.com/">
-          <img src="images/simple-sittemp.webp" width="1936" height="1089" loading="lazy"
-               alt="Simple SITTEMP situational template on a terrain map with an MGRS grid: kill zones, an enemy air defense threat fan, an attack axis, a unit symbol and an air route with checkpoints">
-        </a>
-        <p>
-          A lightweight, browser-based mapping tool for building Situational Templates. Planners place NATO-standard
-          symbols, draw tactical overlays and obstacles, and work with live MGRS coordinates and grid overlays on
-          Google Maps, then export to KML, PDF or PNG. No install and no build step: a quick alternative to heavier C2 systems.
-        </p>
-        <div class="tags">
-          <span class="tag">JavaScript</span><span class="tag">Google Maps API</span><span class="tag">MGRS</span><span class="tag">MIL-STD-2525</span>
-        </div>
-        <div class="actions">
-          <a href="https://sittemp.com/">Launch at sittemp.com →</a>
-          <a href="https://github.com/PrestonDihle/Simple-SITTEMP">Source</a>
-        </div>
-      </article>
-    </div>
-  </section>
 
   <section id="experience">
     <h2>Experience</h2>
@@ -288,6 +265,30 @@ footer { max-width: var(--max); margin: 0 auto; padding: 2rem; font-size: .85rem
           <dt>Training</dt><dd>U.S. Army Biological Integrated Detection Systems (BIDS) Course · Contemporary North Korea Intelligence Course (NSA) · Publicly Available Information Research Plus (PAIR+) · NATO Intelligence Course · Cyber Technical Training for Intelligence Professionals</dd>
         </dl>
       </div>
+    </div>
+  </section>
+  <section id="projects">
+    <h2>Project</h2>
+    <div class="projects">
+      <article class="card featured">
+        <h3>Simple SITTEMP</h3>
+        <a class="shot" href="https://sittemp.com/">
+          <img src="images/simple-sittemp.webp" width="1936" height="1089" loading="lazy"
+               alt="Simple SITTEMP situational template on a terrain map with an MGRS grid: kill zones, an enemy air defense threat fan, an attack axis, a unit symbol and an air route with checkpoints">
+        </a>
+        <p>
+          A lightweight, browser-based mapping tool for building Situational Templates. Planners place NATO-standard
+          symbols, draw tactical overlays and obstacles, and work with live MGRS coordinates and grid overlays on
+          Google Maps, then export to KML, PDF or PNG. No install and no build step: a quick alternative to heavier C2 systems.
+        </p>
+        <div class="tags">
+          <span class="tag">JavaScript</span><span class="tag">Google Maps API</span><span class="tag">MGRS</span><span class="tag">MIL-STD-2525</span>
+        </div>
+        <div class="actions">
+          <a href="https://sittemp.com/">Launch at sittemp.com →</a>
+          <a href="https://github.com/PrestonDihle/Simple-SITTEMP">Source</a>
+        </div>
+      </article>
     </div>
   </section>
 </main>
