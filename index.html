@@ -87,6 +87,12 @@
   }
   .card.featured { grid-column: 1 / -1; border-left: 4px solid var(--accent); }
   .card h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+  .shot { display: block; margin: -.2rem 0 1rem; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+  .shot img { display: block; width: 100%; height: auto; }
+  .clearance {
+    display: inline-block; margin: -.6rem 0 1.4rem; padding: .2rem .7rem; border-radius: 4px;
+    background: var(--accent-soft); color: var(--accent); font-size: .85rem; font-weight: 600; letter-spacing: .03em;
+  }
   .card p { margin: 0 0 .9rem; color: var(--muted); font-size: .95rem; }
   .card .tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .9rem; }
   .tag { font-size: .75rem; padding: .1rem .55rem; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
@@ -151,6 +157,7 @@
   <header class="hero">
     <h1>Preston J. Dihle</h1>
     <p class="role">Military Intelligence Officer · Microbiologist · Biodefense &amp; AI-Enabled Analysis</p>
+    <p class="clearance">TS/SCI Clearance</p>
     <p class="summary">
       Military Intelligence Officer and microbiology expert with deep experience leading intelligence operations
       worldwide, countering asymmetric threats, and integrating machine learning and AI into analytic workflows.
@@ -169,6 +176,10 @@
     <div class="projects">
       <article class="card featured">
         <h3>Simple SITTEMP</h3>
+        <a class="shot" href="https://sittemp.com/">
+          <img src="images/simple-sittemp.jpg" width="1440" height="900" loading="lazy"
+               alt="Simple SITTEMP showing a terrain map of Fort Irwin with an MGRS grid overlay, drawing toolbar and coordinate panel">
+        </a>
         <p>
           A lightweight, browser-based mapping tool for building Situational Templates. Planners place NATO-standard
           symbols, draw tactical overlays and obstacles, and work with live MGRS coordinates and grid overlays on
@@ -178,7 +189,7 @@
           <span class="tag">JavaScript</span><span class="tag">Google Maps API</span><span class="tag">MGRS</span><span class="tag">MIL-STD-2525</span>
         </div>
         <div class="actions">
-          <a href="https://prestondihle.github.io/Simple-SITTEMP/">Launch app →</a>
+          <a href="https://sittemp.com/">Launch at sittemp.com →</a>
           <a href="https://github.com/PrestonDihle/Simple-SITTEMP">Source</a>
         </div>
       </article>
@@ -265,11 +276,48 @@
         </ul>
       </div>
     </div>
+    <div class="job">
+      <div class="when"><span>Jun 2016 – Aug 2017</span><span>Fort Irwin, CA</span></div>
+      <div>
+        <h3>Observer / Coach / Trainer</h3>
+        <p class="org">Operations Group · National Training Center</p>
+        <ul>
+          <li>Evaluated and mentored Army units during high-intensity combat training rotations, improving their battlefield effectiveness.</li>
+          <li>Delivered after-action reviews that pinpointed critical improvements in unit tactics and procedures.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when"><span>Jun 2014 – May 2016</span><span>Fort Irwin, CA</span></div>
+      <div>
+        <h3>Squadron Intelligence Officer</h3>
+        <p class="org">11th Armored Cavalry Regiment</p>
+        <ul>
+          <li>Led intelligence operations for a 700-soldier cavalry squadron supporting continuous opposing-force missions, with in-depth terrain and threat analysis.</li>
+          <li>Mentored and developed a team of 10 intelligence analysts.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when"><span>May 2012 – Sep 2013</span><span>Schweinfurt, Germany</span></div>
+      <div>
+        <h3>CBRNE Reconnaissance Platoon Leader</h3>
+        <p class="org">12th Chemical Company</p>
+        <ul>
+          <li>Led a 30-soldier platoon conducting chemical, biological, radiological and nuclear reconnaissance.</li>
+          <li>Coordinated with multinational partners to strengthen CBRNE response interoperability across Europe.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <section id="publications">
     <h2>Selected Publications</h2>
     <ol class="pubs">
+      <li>
+        <a class="title" href="https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_78349.pdf">Fighting in the Deep: How Aviation Coordinator Intelligence Makes Corps Aviation Survivable</a>
+        <div class="meta">U.S. Army Aviation Digest · Fall 2026 · Vol. 14, Issue 4 · with A. M. Grant, N. C. Jude &amp; A. R. Bock</div>
+      </li>
       <li>
         <a class="title" href="https://divergentoptions.org/2024/05/27/nagorno-karabakh-options/">Nagorno-Karabakh Options</a>
         <div class="meta">Divergent Options · May 2024</div>
